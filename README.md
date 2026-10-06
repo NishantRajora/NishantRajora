@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  📍 Gurugram, India &nbsp;|&nbsp; 🎓 Data Science @ The NorthCap University &nbsp;|&nbsp; 🔭 Open to Data Analytics / BI / ML roles
+  <img src="https://readme-typing-svg.demolab.com/?lines=%F0%9F%93%8D+Gurugram%2C+India;%F0%9F%8E%93+Data+Science+%40+The+NorthCap+University;%F0%9F%94%AD+Open+to+Data+Analytics+%2F+BI+%2F+ML+roles&font=Fira%20Code&center=true&width=560&height=40&duration=3000&pause=1000&color=0E75B6&vCenter=true&size=19" alt="Location, Education, and Roles Typing SVG" />
 </p>
 
 <p align="center">
