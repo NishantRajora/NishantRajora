@@ -144,7 +144,7 @@ Develop retrieval-based, LLM-powered solutions for real problems.
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=NishantRajora&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE" height="170" alt="GitHub stats"/>
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantRajora&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" height="170" alt="Top languages"/>
 
 <br/>
@@ -153,11 +153,7 @@ Develop retrieval-based, LLM-powered solutions for real problems.
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=NishantRajora&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="94%" alt="GitHub trophies"/>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NishantRajora&bg_color=0D1117&color=22D3EE&line=0E75B6&point=FFFFFF&area=true&hide_border=true&custom_title=Nishant's%20Contribution%20Graph" width="94%" alt="Contribution graph"/>
 
 </div>
 
