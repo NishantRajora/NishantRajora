@@ -143,17 +143,24 @@ Develop retrieval-based, LLM-powered solutions for real problems.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=NishantRajora&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NishantRajora&theme=default&hide_border=true" alt="GitHub streak stats"/>
-</picture>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NishantRajora&theme=tokyonight" width="94%" alt="GitHub profile summary"/>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=NishantRajora&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE" height="170" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantRajora&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" height="170" alt="Top languages"/>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantRajora&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantRajora&layout=compact&hide_border=true" alt="Top languages"/>
-</picture>
+<img src="https://streak-stats.demolab.com?user=NishantRajora&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" width="68%" alt="GitHub streak"/>
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=NishantRajora&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="94%" alt="GitHub trophies"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NishantRajora&bg_color=0D1117&color=22D3EE&line=0E75B6&point=FFFFFF&area=true&hide_border=true&custom_title=Nishant's%20Contribution%20Graph" width="94%" alt="Contribution graph"/>
 
 </div>
 
