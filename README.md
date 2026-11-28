@@ -1,141 +1,180 @@
-<h1 align="center">Hi there, I'm Nishant Rajora 👋</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Data+Science+Undergrad+%40+NCU;Turning+Raw+Data+into+Decisions;Data+Analytics+%7C+BI+%7C+ML+%7C+GenAI;Building+RAG+%26+LLM-powered+Apps;Open+to+Data+%2F+Analytics+Roles&font=Fira%20Code&center=true&width=560&height=45&duration=3000&pause=1000&color=0E75B6&vCenter=true&size=22" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=%F0%9F%93%8D+Gurugram%2C+India;%F0%9F%8E%93+Data+Science+%40+The+NorthCap+University;%F0%9F%94%AD+Open+to+Data+Analytics+%2F+BI+%2F+ML+roles&font=Fira%20Code&center=true&width=560&height=40&duration=3000&pause=1000&color=0E75B6&vCenter=true&size=19" alt="Location, Education, and Roles Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://nishantrajora.github.io/Nishant-Rajora-PortFolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/nishant-rajora/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:nishantrajora100@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/NishantRajora" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/nishant_rajora" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-</p>
-
----
-
-### 🚀 About Me
-
-I'm a **Data Science undergraduate** passionate about **Data Analytics, Business Intelligence, Machine Learning, and Generative AI**. I love digging into data, finding patterns, and turning them into insights that actually drive decisions.
-
-- 🔍 Hands-on with **data analysis, ETL, visualization, ML, Big Data, BI tools, and RAG-based AI apps** — through internships, hackathons, and self-driven projects
-- 🌱 Currently deepening my skills in **Advanced ML, SQL Optimization, Power BI & DAX, Data Engineering, Cloud, and Advanced RAG**
-- 🎯 Actively seeking opportunities in **Data Analytics · Data Science · BI · Machine Learning · Data Engineering**
-- 💬 Ask me about **Python, SQL, Pandas, Power BI/Tableau, LangChain/RAG, or anything data-related**
-- ⚡ Fun fact: I enjoy turning messy spreadsheets into clean dashboards ✨
-
----
-
-### 🛠️ Tech Stack
-
-**Languages**
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-</p>
-
-**Data Science & Machine Learning**
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/XGBoost-006400?style=flat-square&logo=python&logoColor=white" />
-</p>
-
-**Computer Vision & Deep Learning**
-<p>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/YOLOv8-00599C?style=flat-square&logo=python&logoColor=white" />
-</p>
-
-**Data Engineering & Big Data**
-<p>
-<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" />
-<img src="https://img.shields.io/badge/HDFS-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" />
-<img src="https://img.shields.io/badge/Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black" />
-<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
-<img src="https://img.shields.io/badge/ETL-4B8BBE?style=flat-square&logo=databricks&logoColor=white" />
-</p>
-
-**Databases**
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-</p>
-
-**Business Intelligence**
-<p>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-</p>
-
-**AI & Generative AI**
-<p>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-8A2BE2?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/LLMs-black?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/ChromaDB-FC521F?style=flat-square" />
-<img src="https://img.shields.io/badge/FAISS-00599C?style=flat-square&logo=meta&logoColor=white" />
-<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white" />
-</p>
-
-**Dev Tools & Platforms**
-<p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/KNIME-FFF500?style=flat-square&logo=knime&logoColor=black" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=NishantRajora&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" height="165" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NishantRajora&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://nishantrajora.github.io/Nishant-Rajora-PortFolio/" target="_blank">🌐 Portfolio</a> &nbsp;•&nbsp;
-  <a href="mailto:nishantrajora100@gmail.com" target="_blank">📫 Email</a> &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/nishant-rajora/" target="_blank">💼 LinkedIn</a> &nbsp;•&nbsp;
-  <a href="https://github.com/NishantRajora" target="_blank">💻 GitHub</a> &nbsp;•&nbsp;
-  <a href="https://leetcode.com/u/nishant_rajora" target="_blank">🧩 LeetCode</a>
-</p>
+<!-- NISHANT RAJORA | DATA SCIENCE -->
 
 <div align="center">
 
-### ⭐ Turning Data into Decisions
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:00BCD4&height=210&section=header&text=Nishant%20Rajora&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Analytics%20%7C%20Machine%20Learning&descAlignY=58&descAlign=50" width="100%" alt="Nishant Rajora header"/>
 
-<img src="https://komarev.com/ghpvc/?username=NishantRajora&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+<p>
+  <a href="https://nishantrajora.github.io/Nishant-Rajora-PortFolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0D47A1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/nishant-rajora/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:nishantrajora100@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/NishantRajora"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=22D3EE&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+clear+decisions;Building+ML+and+Generative+AI+solutions;Creating+dashboards+that+tell+a+story;Always+learning.+Always+building.)](https://github.com/NishantRajora)
+
+<img src="https://komarev.com/ghpvc/?username=NishantRajora&label=PROFILE+VIEWS&style=for-the-badge&color=0d47a1" alt="Profile views"/>
+
+</div>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" /> About Me
+
+<table>
+<tr>
+<td width="58%">
+
+I am a **Data Science undergraduate** at **The NorthCap University** who enjoys transforming messy, complex data into useful insights and practical applications.
+
+My work spans **data analytics, business intelligence, machine learning, data engineering, computer vision, and RAG-powered applications**.
+
+</td>
+<td width="42%">
+
+```text
+LOCATION     Gurugram, India
+FOCUS        Data Analytics & BI
+LEARNING     Advanced ML & RAG
+STATUS       Open to opportunities
+INTERESTS    ML  |  SQL  |  GenAI
+```
+
+</td>
+</tr>
+</table>
+
+- Designing end-to-end analytics workflows from raw data to decision-ready dashboards
+- Building machine learning models and LLM applications grounded in real use cases
+- Exploring SQL optimization, Power BI/DAX, data engineering, cloud, and advanced RAG
+- Open to roles in **Data Analytics, Data Science, BI, ML, and Data Engineering**
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32" /> Tech Stack
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,mysql" />
+
+</td>
+<td align="center" width="25%">
+
+**ML & Data**
+
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,tensorflow" />
+
+</td>
+<td align="center" width="25%">
+
+**Visualization**
+
+<img src="https://skillicons.dev/icons?i=sklearn" />
+
+<sub>Pandas · NumPy · Seaborn</sub>
+
+</td>
+<td align="center" width="25%">
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>View complete technology toolkit</b></summary>
+
+| Area | Technologies |
+|:---|:---|
+| **Languages & Databases** | Python, Java, SQL, MySQL, MongoDB |
+| **Data Science** | Pandas, NumPy, Scikit-Learn, XGBoost, Matplotlib, Seaborn |
+| **Deep Learning** | PyTorch, OpenCV, YOLOv8 |
+| **Big Data & Engineering** | Hadoop, HDFS, Hive, Apache Spark, ETL |
+| **Business Intelligence** | Power BI, DAX, Tableau, Microsoft Excel, KNIME |
+| **Generative AI** | LangChain, RAG, Hugging Face, Ollama, ChromaDB, FAISS, Pinecone |
+| **App Development** | FastAPI, Streamlit, Jupyter |
+| **Cloud & DevOps** | Docker, Git, GitHub, VS Code |
+
+</details>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" /> What I Bring
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 📊
+**Analytics**
+
+Clean, explore, and transform data into actionable insights.
+
+</td>
+<td align="center" width="33%">
+
+### 🤖
+**Machine Learning**
+
+Build, train, evaluate, and improve predictive models.
+
+</td>
+<td align="center" width="33%">
+
+### ✨
+**AI Applications**
+
+Develop retrieval-based, LLM-powered solutions for real problems.
+
+</td>
+</tr>
+</table>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" /> GitHub Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=NishantRajora&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NishantRajora&theme=default&hide_border=true" alt="GitHub streak stats"/>
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantRajora&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantRajora&layout=compact&hide_border=true" alt="Top languages"/>
+</picture>
+
+</div>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Link.png" width="32" /> Let's Connect
+
+<div align="center">
+
+<a href="https://nishantrajora.github.io/Nishant-Rajora-PortFolio/"><img src="https://img.shields.io/badge/Explore_My_Portfolio-0D47A1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/nishant-rajora/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+&nbsp;
+<a href="mailto:nishantrajora100@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+&nbsp;
+<a href="https://leetcode.com/u/nishant_rajora"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 
 <br/><br/>
 
-**Focused on Learning • Building • Analyzing • Innovating**
-
-
+**Learning • Building • Analyzing • Innovating**
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:00BCD4&height=100&section=footer" width="100%" alt="Footer"/>
