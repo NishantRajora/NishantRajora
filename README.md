@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:00BCD4&height=210&section=header&text=Nishant%20Rajora&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Analytics%20%7C%20Machine%20Learning&descAlignY=58&descAlign=50" width="100%" alt="Nishant Rajora header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:00BCD4&height=210&section=header&text=Nishant%20Rajora&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20AI%20%7C%20LLMs%20%7C%20Machine%20Learning&descAlignY=58&descAlign=50" width="100%" alt="Nishant Rajora header"/>
 
 <p>
   <a href="https://nishantrajora.github.io/Nishant-Rajora-PortFolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0D47A1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -11,7 +11,7 @@
   <a href="https://github.com/NishantRajora"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=22D3EE&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+clear+decisions;Building+ML+and+Generative+AI+solutions;Creating+dashboards+that+tell+a+story;Always+learning.+Always+building.)](https://github.com/NishantRajora)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=22D3EE&center=true&vCenter=true&width=700&lines=Turning+raw+data+into+clear+decisions;Building+AI+and+Large+Language+Model+solutions;Creating+RAG+and+Generative+AI+applications;Building+ML+models+that+solve+real+problems;Always+learning.+Always+building.)](https://github.com/NishantRajora)
 
 <img src="https://komarev.com/ghpvc/?username=NishantRajora&label=PROFILE+VIEWS&style=for-the-badge&color=0d47a1" alt="Profile views"/>
 
@@ -27,17 +27,17 @@
 
 I am a **Data Science undergraduate** at **The NorthCap University** who enjoys transforming messy, complex data into useful insights and practical applications.
 
-My work spans **data analytics, business intelligence, machine learning, data engineering, computer vision, and RAG-powered applications**.
+My work spans **data analytics, business intelligence, machine learning, artificial intelligence, and Large Language Model applications**, including RAG systems and Generative AI.
 
 </td>
 <td width="42%">
 
 ```text
 LOCATION     Gurugram, India
-FOCUS        Data Analytics & BI
+FOCUS        Analytics, AI & LLMs
 LEARNING     Advanced ML & RAG
 STATUS       Open to opportunities
-INTERESTS    ML  |  SQL  |  GenAI
+INTERESTS    AI  |  LLM  |  SQL
 ```
 
 </td>
@@ -47,7 +47,7 @@ INTERESTS    ML  |  SQL  |  GenAI
 - Designing end-to-end analytics workflows from raw data to decision-ready dashboards
 - Building machine learning models and LLM applications grounded in real use cases
 - Exploring SQL optimization, Power BI/DAX, data engineering, cloud, and advanced RAG
-- Open to roles in **Data Analytics, Data Science, BI, ML, and Data Engineering**
+- Open to roles in **Data Analytics, Data Science, AI, LLM, ML, and Data Engineering**
 
 ---
 
@@ -64,7 +64,7 @@ INTERESTS    ML  |  SQL  |  GenAI
 </td>
 <td align="center" width="25%">
 
-**ML & Data**
+**ML, AI & LLM**
 
 <img src="https://skillicons.dev/icons?i=pytorch,opencv,tensorflow" />
 
@@ -121,15 +121,15 @@ Clean, explore, and transform data into actionable insights.
 <td align="center" width="33%">
 
 ### 🤖
-**Machine Learning**
+**Machine Learning & AI**
 
-Build, train, evaluate, and improve predictive models.
+Build, train, evaluate, and improve AI and predictive models.
 
 </td>
 <td align="center" width="33%">
 
 ### ✨
-**AI Applications**
+**LLM & AI Applications**
 
 Develop retrieval-based, LLM-powered solutions for real problems.
 
