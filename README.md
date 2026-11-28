@@ -19,7 +19,7 @@
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" /> About Me
+## About Me
 
 <table>
 <tr>
@@ -51,7 +51,7 @@ INTERESTS    AI  |  LLM  |  SQL
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32" /> Tech Stack
+## Tech Stack
 
 <table>
 <tr>
@@ -106,13 +106,12 @@ INTERESTS    AI  |  LLM  |  SQL
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" /> What I Bring
+## What I Bring
 
 <table>
 <tr>
 <td align="center" width="33%">
 
-### 📊
 **Analytics**
 
 Clean, explore, and transform data into actionable insights.
@@ -120,7 +119,6 @@ Clean, explore, and transform data into actionable insights.
 </td>
 <td align="center" width="33%">
 
-### 🤖
 **Machine Learning & AI**
 
 Build, train, evaluate, and improve AI and predictive models.
@@ -128,7 +126,6 @@ Build, train, evaluate, and improve AI and predictive models.
 </td>
 <td align="center" width="33%">
 
-### ✨
 **LLM & AI Applications**
 
 Develop retrieval-based, LLM-powered solutions for real problems.
@@ -139,17 +136,34 @@ Develop retrieval-based, LLM-powered solutions for real problems.
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" /> GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NishantRajora&theme=tokyonight" width="94%" alt="GitHub profile summary"/>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=NishantRajora&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE" height="170" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantRajora&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" height="170" alt="Top languages"/>
+
+<br/>
+
 <img src="https://streak-stats.demolab.com?user=NishantRajora&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" width="68%" alt="GitHub streak"/>
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=NishantRajora&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="94%" alt="GitHub trophies"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NishantRajora&bg_color=0D1117&color=22D3EE&line=0E75B6&point=FFFFFF&area=true&hide_border=true&custom_title=Nishant's%20Contribution%20Graph" width="94%" alt="Contribution graph"/>
 
 </div>
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Link.png" width="32" /> Let's Connect
+## Let's Connect
 
 <div align="center">
 
